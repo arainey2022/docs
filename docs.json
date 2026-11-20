@@ -680,6 +680,31 @@
   },
   "redirects": [
     {
+      "source": "/features/integrations/zendesk-messaging",
+      "destination": "/features/channels/zendesk/zendesk-messaging",
+      "permanent": true
+    },
+    {
+      "source": "/features/channels/zendesk-messaging",
+      "destination": "/features/channels/zendesk/zendesk-messaging",
+      "permanent": true
+    },
+    {
+      "source": "/features/train-on-historic-tickets",
+      "destination": "/features/training-on-historic-tickets",
+      "permanent": true
+    },
+    {
+      "source": "/features/escalation-data-collection-emails",
+      "destination": "/features/escalation-data-collection",
+      "permanent": true
+    },
+    {
+      "source": "/welcome/welcome-to-my-askai",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/features/integrations/:slug*",
       "destination": "/features/channels/:slug*",
       "permanent": true
