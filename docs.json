@@ -680,6 +680,21 @@
   },
   "redirects": [
     {
+      "source": "/security- -privacy/security",
+      "destination": "/security-+-privacy/security",
+      "permanent": true
+    },
+    {
+      "source": "/security- -",
+      "destination": "/security-+-privacy/security",
+      "permanent": true
+    },
+    {
+      "source": "/features/channels/zendesk/zendesk-tagging- -sentiment",
+      "destination": "/features/channels/zendesk/zendesk-tagging",
+      "permanent": true
+    },
+    {
       "source": "/features/integrations/zendesk-messaging",
       "destination": "/features/channels/zendesk/zendesk-messaging",
       "permanent": true
@@ -750,7 +765,7 @@
       "permanent": true
     },
     {
-      "source": "/features/channels/zendesk/zendesk-tagging-\\+-sentiment",
+      "source": "/features/channels/zendesk/zendesk-tagging-+-sentiment",
       "destination": "/features/channels/zendesk/zendesk-tagging",
       "permanent": true
     },
