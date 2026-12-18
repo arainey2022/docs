@@ -1,14 +1,63 @@
 ---
 title: "Your data"
-description: "At My AskAI we do the utmost to ensure your data remains private."
+description: "Check how we use, store and delete support data and how to make a request."
 ---
 
-### Who owns the data that is uploaded?
+### Who controls my data?
 
-The content and data you upload to the site is yours and only yours, it is not used by us for any other purpose than providing you with the My AskAI service or helping to answer any customer support queries you have and obviously is deleted when you delete it in the UI.
+You keep your rights in the material you supply. You choose the sources, connections and actions. We process the data on your instructions. Schedule 2 of our [Data Processing Agreement (DPA)](https://docs.google.com/document/d/1kFq9PfociN44ZtlEKxMPz1naIlVFhBAue5fC_X5mSfo/edit?usp=sharing) describes the safeguards.
 
-### What do you use my data for?
+### Is my data used to train AI models?
 
-We only use your data to allow you to access your AI support agent and to improve the product, we do not pass it on to any 3rd parties for marketing purposes.
+No. We use your data only to provide, support and secure your service. Qdrant stores your search index. Voyage AI ranks passages, with Cohere as the fallback. TypeSafe classifies queries and deletes request content when it responds. Google Cloud’s Gemini can process prompts and generate replies.
 
-You can see full details of our Privacy Policy here: [https://myaskai.com/privacy](https://myaskai.com/privacy).
+### Why can I see past conversations if an AI provider uses zero retention?
+
+Zero retention applies to the provider’s copy of an eligible request. We keep your conversation history so your team can review replies and resume a case without asking the same questions again. We use service logs to fix problems and protect your account. We don’t use these records to train AI models.
+
+### How long do you keep my data?
+
+Our standard retention period for conversation logs is 30 days. We follow any shorter limits. Your agreement and instructions govern tickets, logs, image descriptions and identifiable summaries.
+
+We delete our copy of each ticket image immediately after analysis. Your helpdesk controls the original. [OpenAI may keep a flagged image for safety review](/security-+-privacy/privacy/openai).
+
+- We set AI trace files in Cloudflare R2 to expire after 28 days.
+- Our Cloudflare D1 database has a separate 30-day recovery window.
+- AWS database and file recovery covers seven days.
+
+Recovery windows do not extend ticket deadlines. An older backup can include deleted data. We reapply deletions before we use restored data. When the service ends, we return or delete your data as you direct. Deadlines cover suppliers and backups unless the law requires storage.
+
+We use source files for import and necessary retries. We keep extracted passages and indexes while the connected source is needed for search.
+
+### Can you confirm deletion?
+
+Email [team@myaskai.com](mailto:team@myaskai.com) with the account and date range. Your DPA governs any required evidence. Your helpdesk controls its original records.
+
+### How do I exercise my rights?
+
+Contact the business responsible for your ticket. For My AskAI account requests, email [team@myaskai.com](mailto:team@myaskai.com). Our [Privacy Policy](https://myaskai.com/privacy) explains your rights, time limits and complaint routes.
+
+See [where we process data and which suppliers we use](/security-+-privacy/privacy/regulations/gdpr-compliance).
+
+## Leaving My AskAI and moving your data in the EU
+
+### How do I move my data?
+
+If Chapter VI of the EU Data Act applies, the [Terms of Service](https://myaskai.com/terms) explain how to move your data to another provider or your own systems, or ask us to delete it. Email [team@myaskai.com](mailto:team@myaskai.com) with your account, authorized contact and any destination details. Keep access to your original helpdesk and knowledge sources until you check the transfer.
+
+### Which data and formats can I export?
+
+In [Insights](/features/insights), select **Explorer** and **Export**. Choose a date range of up to 30 days. This limit applies to the report. Your agreement governs retention.
+
+- **Conversation and question records.** The CSV file can include an ID, date, channel, text, title, category, handoff, resolution and feedback.
+- **Knowledge content, source records, replies, drafts, summaries, reports and activity records.** Request a transfer in text or CSV format. CSV files use column headings.
+- **Settings and workflows.** We provide JSON objects with source identifiers, fields and settings. JSON uses named fields and arrays.
+- **Original files.** We use available source formats.
+
+We provide the applicable interface details for switching. Access depends on the records we still hold and your rights to use them. Reconnect third-party services at the destination. Saved credentials and access to another provider’s systems do not transfer.
+
+### Which laws and access controls apply?
+
+The main service uses US infrastructure with UK staff access. Cloudflare operates a global network. Schedule 1 of the [Data Processing Agreement (DPA)](https://docs.google.com/document/d/1kFq9PfociN44ZtlEKxMPz1naIlVFhBAue5fC_X5mSfo/edit?usp=sharing) lists the providers, processing locations and transfer safeguards for each service.
+
+For non-personal data held in the EU, we restrict access, use contractual controls and check the authority and scope of government demands. We apply the safeguards in Article 32 of the EU Data Act where access or transfer would conflict with EU or national law.

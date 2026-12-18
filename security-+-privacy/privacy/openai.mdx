@@ -1,22 +1,30 @@
 ---
 title: "OpenAI"
-description: "How does My AskAI work with OpenAI?"
+description: "Learn what we send to OpenAI and how provider retention differs from your conversation history."
 ---
 
-### Does OpenAI use my conversations to train its model?
+### What does OpenAI receive?
 
-No. OpenAI no longer uses other people’s data for their training for use via the API (and hasn’t since 1 March 2023).&#x20;
+OpenAI processes prompts, replies, embeddings and images. A prompt can include ticket history, relevant passages or order details. An embedding represents text as numbers. Azure OpenAI is the fallback for all OpenAI functions.
 
-You can learn more about their data retention policy here: [https://openai.com/policies/api-data-usage-policies](https://openai.com/policies/api-data-usage-policies).
+### Does OpenAI use my conversations to train its models?
 
-### Do I need to add an OpenAI key
+No. We do not use your data to train AI models.
 
-No, unless you are on an Enterprise plan and choose to use your own key.
+### How long can OpenAI keep data?
 
-### Can OpenAI access documents?
+OpenAI’s standard API abuse monitoring logs can retain content for up to 30 days, subject to exceptions. Zero Data Retention applies only to approved configurations and eligible features. See [OpenAI’s data controls](https://developers.openai.com/api/docs/guides/your-data).
 
-No. OpenAI doesn’t store any of your content.&#x20;
+### What happens to attachments?
 
-Your content is processed by them, to convert the text into searchable numbers (vectors), but it isn’t actually stored by them.&#x20;
+We send supported helpdesk images to OpenAI or its Azure fallback for analysis. We skip PDFs on this route. We delete our copy immediately after analysis. Your helpdesk controls the original. Text descriptions follow your ticket retention rules. OpenAI may keep flagged images for safety review. If your agreement prohibits this, we use text instead.
 
-All content storage is with [Qdrant](https://qdrant.tech/).
+### Why can I still see past conversations?
+
+Zero retention applies to the provider’s copy of an eligible request. We keep your conversation history so your team can review replies and resume a case without asking the same questions again. We use service logs to fix problems and protect your account. We don’t use these records to train AI models.
+
+See [My AskAI’s retention periods](/security-+-privacy/privacy/your-data).
+
+### Do I need an OpenAI key?
+
+No. If you have an Enterprise plan, you can choose to use your own key.

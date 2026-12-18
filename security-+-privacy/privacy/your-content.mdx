@@ -1,14 +1,20 @@
 ---
 title: "Your content"
-description: "At My AskAI we do the utmost to ensure your content remains your content."
+description: "See what happens to uploaded files, imported text and your search index."
 ---
 
-### Where is information stored?
+### Who owns my content?
 
-Content (webpages) you upload are securely stored with [Qdrant](https://qdrant.tech/) once they've been processed by OpenAI (who don’t store them or anything shared via API (except for a 30-day abuse monitoring period) with them - see here for more: [https://openai.com/policies/api-data-usage-policies](https://openai.com/policies/api-data-usage-policies)).&#x20;
+You keep your rights in the material you supply. You choose the sources, connections and actions. We process the data on your instructions. Schedule 2 of our [Data Processing Agreement (DPA)](https://docs.google.com/document/d/1kFq9PfociN44ZtlEKxMPz1naIlVFhBAue5fC_X5mSfo/edit?usp=sharing) describes the safeguards.
 
-We use Qdrant as our “vector database”, this is where the chunks of text are stored along with their corresponding “vectors”.
+### What happens to my files?
 
-### Where are your servers located?
+We use source files for import and necessary retries. We keep extracted passages and indexes while the connected source is needed for search.
 
-Our servers are in the US and EU (mainly US) - Google Cloud Platform (GCP) and located in The Dalles, Oregon, USA (us-west1-gcp).
+Qdrant is our only vector database for customer knowledge. We use it to store text passages and their numerical representations, called embeddings. When a customer asks a question, Voyage AI ranks relevant passages. Cohere is the fallback. We do not use your content to train AI models.
+
+### Where is my content stored?
+
+We host our main databases in the US. Our UK team can access them to run and support your service. Standard contractual clauses (SCCs) can allow US transfers after the required checks and any extra protections. If you require EU-only hosting, our standard service does not meet that requirement.
+
+See [subprocessors and transfer safeguards](/security-+-privacy/privacy/regulations/gdpr-compliance#our-subprocessors) and [data retention and deletion](/security-+-privacy/privacy/your-data).

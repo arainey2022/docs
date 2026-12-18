@@ -1,14 +1,12 @@
 ---
 title: "(Large Language Models) LLMs"
-description: "Which model or (Large Language Model) LLM does My AskAI use?"
+description: "Which AI providers does My AskAI use for replies, search and classification?"
 ---
 
-My AskAI uses a variety of models to provide the highest quality AI agent responses.
+The providers we use depend on the task. Only the providers needed for a request receive the relevant information.
 
-There is no single model used, there are a combination of smaller, faster models for certain parts of the answering process, combined with more powerful or fine-tuned models for final responses.
+- **Replies and images.** OpenAI processes prompts, replies, embeddings and images. Azure OpenAI is the fallback for all OpenAI functions. Google Cloud’s Gemini can also process prompts and generate replies.
+- **Search.** Qdrant stores your knowledge index. Voyage AI ranks the most relevant passages for a question. Cohere is the fallback for ranking.
+- **Classification.** TypeSafe classifies queries and deletes request content when it responds.
 
-These models are continually being re-evaluated, benchmarked and A/B tested to improve overall AI resolution for our users.
-
-We predominantly use OpenAI models (generally whichever is the latest model at time of writing), however for certain tasks we may use Google or Anthropic models where performance is superior.
-
-We don't currently use any reasoning models due to their slower speeds for responses.
+We do not use your data to train AI models. See [OpenAI data controls](/security-+-privacy/privacy/openai), [conversation history](/security-+-privacy/privacy/your-data) and [our subprocessors](/security-+-privacy/privacy/regulations/gdpr-compliance#our-subprocessors).
